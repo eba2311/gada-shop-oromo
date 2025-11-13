@@ -1,0 +1,1 @@
+# gada-shop-oromo
